@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|README\.md|PROJECT_REPORT_HANDOVER\.md)$">
+    Require all denied
+</FilesMatch>

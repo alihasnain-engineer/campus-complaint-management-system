@@ -1,0 +1,27 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs, temp and backup files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local overrides and secrets
+.env
+config.local.php
+
+# Database dumps containing real data (only database/campus_complaints.sql is tracked)
+*.sqlite
+*.sql.gz
+!database/campus_complaints.sql
+
+# Archives and private notes
+*.zip
+evidence/
+PROJECT_REPORT_HANDOVER.md
